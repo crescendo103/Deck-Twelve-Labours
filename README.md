@@ -10,6 +10,9 @@
 ## 🛠 개발 환경
 - **Engine**: Unity
 
+## 📄 기술문서
+[Deck-Twelve-Labours (1).pdf](https://github.com/user-attachments/files/29507191/Deck-Twelve-Labours.1.pdf)
+
 ## 🌿 브랜치 안내
 
 | 브랜치 | 설명 |
