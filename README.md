@@ -11,7 +11,7 @@
 - **Engine**: Unity
 
 ## 📄 기술문서
-[Deck-Twelve-Labours (1).pdf](https://github.com/user-attachments/files/29507191/Deck-Twelve-Labours.1.pdf)
+[동아리_유니티_팀프로젝트.pdf](https://github.com/user-attachments/files/35717669/_._.pdf)
 
 ## 🌿 브랜치 안내
 
